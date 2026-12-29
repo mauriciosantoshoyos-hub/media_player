@@ -1,0 +1,9 @@
+[tool.mypy]
+strict = true
+packages = ["media_player", "tests"]
+
+[[tool.mypy.overrides]]
+# python-mpv ships no type information; only engine.py touches it.
+module = "mpv"
+ignore_missing_imports = true
+follow_untyped_imports = false

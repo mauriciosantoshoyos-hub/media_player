@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Media Player
+Comment=Play any sound or video
+Exec=media-player %F
+Icon=media-player
+Terminal=false
+Categories=AudioVideo;Audio;Video;Player;
+MimeType=audio/aac;audio/ac3;audio/flac;audio/mp4;audio/mpeg;audio/ogg;audio/opus;audio/vnd.wave;audio/webm;audio/x-aiff;audio/x-ape;audio/x-flac;audio/x-m4a;audio/x-matroska;audio/x-mp3;audio/x-ms-wma;audio/x-opus+ogg;audio/x-vorbis+ogg;audio/x-wav;audio/x-wavpack;audio/wav;video/3gpp;video/mp2t;video/mp4;video/mpeg;video/ogg;video/quicktime;video/vnd.avi;video/webm;video/x-flv;video/x-matroska;video/x-ms-wmv;video/x-msvideo;video/x-ogm+ogg;
